@@ -1,6 +1,6 @@
 
-# for i in range(1,11):
-#     print(i)
+for i in range(1,11):
+    print(f" {i} = {i*10} ")
 
 i = 1
 num = int(input("Enter Num:"))
